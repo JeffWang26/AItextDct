@@ -1,0 +1,38 @@
+{
+  "calls": 4500,
+  "authors_per_dataset": 100,
+  "split": "train",
+  "shots": 0,
+  "seed": 42,
+  "cohort": "First 100 previously prepared authors per dataset; all answers collected afresh",
+  "donor": "Seeded choice among up to 20 eligible non-evaluation authors with the closest ordered history lengths, prioritizing donors at least as long as the true texts. Donor histories are capped at the corresponding true whitespace word counts.",
+  "endpoint": "https://wills-adobe-capstone.services.ai.azure.com/openai/v1",
+  "model": "gpt-5-mini",
+  "max_completion_tokens": 220,
+  "response_format": "json_object",
+  "template_sha256": "b22e609fc23bba0457f3defb0f0461b833abe123b99da6547e31089ff271877d",
+  "jobs_sha256": "55b0132d7c91a9857d34e8e8fb9f2938017b128563f46f1eb0820cdf76d10d9f",
+  "contrasts": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "bootstrap_draws": 2000
+}
